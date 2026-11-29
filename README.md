@@ -58,7 +58,7 @@ I'm a passionate Data Science and AI enthusiast from Pakistan, interested in tra
 ## 🚀 Featured Projects
 
 ### 📊 Data Science & Machine Learning
-- 🌐 [**Hina-Portfolio**](https://github.com/H-coder50/Hina-Portfolio) — Streamlit application for analyzing and predicting student dropout patterns.
+- 🌐 [**Hina-Portfolio**](https://github.com/H-coder50/Hina-Portfolio) — My personal portfolio! shows my technical skills, professional interests, and projects in **Data Science, Machine Learning, Artificial Intelligence**.
 - 🎬 [**IMDb Sentiment Analysis**](https://github.com/H-coder50/IMDB-Sentiment-Analysis) — NLP-based sentiment classification of movie reviews.
 
 ### 🤖 Artificial Intelligence & Generative AI
