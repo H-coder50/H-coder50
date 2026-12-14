@@ -18,7 +18,6 @@ Data Scientist and AI Engineer with hands-on experience in Python, data analysis
 - 🤖 Interested in **Machine Learning, Deep Learning, NLP & AI applications**
 - 👯 Open to collaborating on **Open-source AI & Machine Learning projects**
 - 💡 I enjoy learning new technologies and solving real-world problems using Python
-- 📫 Reach me at **[Email](mailto:hinaashar2020@gmail.com)**
 
 ---
 
