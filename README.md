@@ -10,7 +10,8 @@
 
 ## 👩‍💻 About Me
 
-I'm a passionate Data Science and AI enthusiast from Pakistan, interested in transforming data into meaningful insights and building intelligent applications.
+Data Scientist and AI Engineer with hands-on experience in Python, data analysis and visualization, machine learning, deep learning, NLP, generative AI, computer vision/OCR, and AI application development. Builds practical data-driven applications, forecasting workflows, and local LLM projects while continuing to learn and apply new technologies.
+
 
 - 🔭 Currently building **Data Science, Machine Learning & AI projects**
 - 🌱 Learning **Agentic AI & Cloud Computing**
@@ -69,23 +70,20 @@ I'm a passionate Data Science and AI enthusiast from Pakistan, interested in tra
 
 ## 🚀 Featured Projects
 
-### 📊 Data Science & Machine Learning
 
 - 🌐 [**Personal AI Digital Twin Portfolio Website**](https://personal-ai-digital-twin.netlify.app/) — My personal portfolio website showcasing my technical skills, professional interests, experience, services, and projects in **Data Science, Machine Learning, Artificial Intelligence**.
+  
 - 🎬 [**IMDb Sentiment Analysis**](https://github.com/H-coder50/IMDB-Sentiment-Analysis) — NLP-based sentiment classification of movie reviews.
 
-### 🤖 Artificial Intelligence & Generative AI
-
 - 🤖 [**Data Analysis Agent**](https://github.com/H-coder50/Data-Analysis-Agent) — AI-powered data analysis using Ollama, Llama models, and Streamlit.
+
 - 🎓 [**AI Tutor Project**](https://github.com/H-coder50/AI-Tutor-Project) — AI-powered tutor for personalized learning.
+
 - 📝 [**Text Summarizer AI**](https://github.com/H-coder50/Text-Summarizer-AI-Project) — AI application for automatic text summarization.
+  
 - 🧾 [**AI-Powered Receipt Analyzer**](https://github.com/H-coder50/AI-Powered-Receipt-Analyzer) — AI-powered receipt processing and expense analysis.
 
-### 🔍 Computer Vision & OCR
-
 - 🪪 [**CNIC KYC OCR Project**](https://github.com/H-coder50/CNIC-KYC-OCR-Project) — OCR-based CNIC data extraction and verification.
-
-### 🌐 Web Development
 
 - 🛒 [**Amazon Clone Website**](https://github.com/H-coder50/Amazon-clone-website) — Amazon-inspired website built using HTML and CSS.
 
