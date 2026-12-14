@@ -2,9 +2,9 @@
 
 ### Data Scientist | AI Engineer
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=H-coder50&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=H-coder50\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile views" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=H-coder50&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
+</p>
 
 ---
 
