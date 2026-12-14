@@ -10,7 +10,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a passionate Data Science and AI Engineer from Pakistan, interested in transforming data into meaningful insights and building intelligent applications.
+Data Scientist and AI Engineer with hands-on experience in Python, data analysis and visualization, machine learning, deep learning, NLP, generative AI, computer vision/OCR, and AI application development. Builds practical data-driven applications, forecasting workflows, and local LLM projects while continuing to learn and apply new technologies.
 
 - 🔭 Currently building **Data Science, Machine Learning & AI projects**
 - 🌱 Learning **Agentic AI & Vibe Engineering**
